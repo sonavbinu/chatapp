@@ -1,9 +1,10 @@
 import React from 'react';
+import FirstPage from './components/FirstPage/firstPage';
 
 const App: React.FC = () => {
   return (
     <div>
-      <h1>hello</h1>
+      <FirstPage />
     </div>
   );
 };

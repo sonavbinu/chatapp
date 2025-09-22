@@ -1,0 +1,23 @@
+import React from 'react';
+import './FirstPage.scss';
+
+const FirstPage: React.FC = () => {
+  return (
+    <div className="first-page-main">
+      <div>
+        <img src="/first-image.png" alt="" />
+      </div>
+      <div className="welcome-card">
+        <div>
+          <h1>Welcome to "HiChat"</h1>
+          <p>The place where you will find friends to chat with</p>
+        </div>
+        <div>
+          <button>Get Started</button>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default FirstPage;
