@@ -15,7 +15,7 @@ const FirstPage: React.FC = () => {
           <p>The place where you will find friends to chat with</p>
         </div>
         <div>
-          <button onClick={() => '/second-page'}>Get Started</button>
+          <button onClick={() => navigate('/second-page')}>Get Started</button>
         </div>
       </div>
     </div>
