@@ -12,6 +12,9 @@
   "dependencies": {
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
+    "react-router-dom": "^7.9.1",
+    "route": "^0.2.5",
+    "routes": "^2.1.0",
     "sass": "^1.93.0"
   },
   "devDependencies": {

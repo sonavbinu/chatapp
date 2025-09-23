@@ -1,7 +1,9 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import './FirstPage.scss';
 
 const FirstPage: React.FC = () => {
+  const navigate = useNavigate();
   return (
     <div className="first-page-main">
       <div>
@@ -13,7 +15,7 @@ const FirstPage: React.FC = () => {
           <p>The place where you will find friends to chat with</p>
         </div>
         <div>
-          <button>Get Started</button>
+          <button onClick={() => '/second-page'}>Get Started</button>
         </div>
       </div>
     </div>
